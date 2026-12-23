@@ -18,6 +18,10 @@ class TestPixels(unittest.TestCase):
             with self.assertRaises(ValueError):
                 rows(bytes(6), *args)
 
+    def test_negative_top(self):
+        with self.assertRaises(ValueError):
+            crop([[1]], 0, -1, 1, 1)
+
     def test_crop(self):
         self.assertEqual(crop([[0, 1], [2, 3]], 1, 1, 2, 2), [[3]])
         with self.assertRaises(ValueError):
