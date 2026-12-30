@@ -4,6 +4,20 @@
 
 Four Python examples compare RGB24 row stride, channel order, crop bounds and 10-bit sample alignment. Open the offline HTML file to inspect the results. Standard library only.
 
+## バージョン・検証情報
+
+| 項目 | 内容 |
+|---|---|
+| バージョン | v0.1.0（初回ソース固定版） |
+| 基準 | [公開済みコードのコミット](https://github.com/okakousuke/image-buffer-examples/tree/6f5925b5488a8cd9d54f2cd7fb7d5a5a95a528d8) |
+| 動作環境 | 閲覧はブラウザ、再生成はPython 3.10以降 |
+| 再現・使い方 | 下記「まずは画像を見比べる／再生成とテスト」を参照 |
+| 確認範囲 | 既存READMEに合成バイト列・同梱HTMLの一致確認の試験を記載 |
+| 未確認・制約 | 実機カメラ・キャプチャ機器は未検証。 |
+| ライセンス | [MIT License](LICENSE) |
+
+このタグは公開済みソースを固定するものです。版固定時は README のみ更新し、コード・試験ファイルを変更していません。既存の確認記録と未確認事項を区別し、今回の版固定時に新規試験は実施していません。
+
 ## まずは画像を見比べる
 
 ダウンロードした [comparison.html](comparison.html) をブラウザで開くと、同じ入力を二通りに読み取った結果が並びます。PythonをインストールしていないPCでも閲覧できます。GitHubのファイル画面ではHTMLのソースが表示されます。
