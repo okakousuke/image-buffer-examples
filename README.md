@@ -29,6 +29,14 @@ Four Python examples compare RGB24 row stride, channel order, crop bounds and 10
 | 右端が1画素欠ける | 終了位置を7から8に変えて列7を含める | `crop` |
 | 濃淡がすべて黒になる | 上位寄せされた値を6ビット右にずらす | `unpack10` |
 
+## 画面例
+
+同梱の `comparison.html`（合成バイト列）の表示です。
+
+![合成バイト列の比較画面。30バイトずつ読むと色が崩れ、32バイトずつ読むと5色の縦帯になる。下段はBGRとRGBの解釈の違いで、左端が青と赤に分かれる。](docs/images/stride-and-channel-order.png)
+
+![切り出し範囲 [2:7] は5画素、[2:8] は6画素になる比較。10ビット値は下位10ビットを読むと全面黒、上位10ビットを読むと16段階の濃淡になる。](docs/images/crop-and-10bit.png)
+
 ## 1行のどこまでが画素か
 
 ```text
